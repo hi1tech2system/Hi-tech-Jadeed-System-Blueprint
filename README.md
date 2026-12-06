@@ -9,7 +9,7 @@ Global Open-Source Blueprint &amp; Referendum Portal — Zero Patents, Zero Poll
 ## 🚀 Live Portal & Concept Video
 
 * 🗳️ **Global Referendum & Engineering Portal:** [Click Here to Review, Vote & Submit Engineering Designs](https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec)
-* 🎥 **Concept & Visual Prototype Video:** * 🎥 **Concept & Visual Prototype Video:** [Watch Jadeed System on YouTube](https://youtu.be/h8Z4ZBO9JjI?si=VptYtaXS170VIQMj)
+* 🎥 **Concept & Visual Prototype Video:** * [Watch Jadeed System on YouTube](https://youtu.be/h8Z4ZBO9JjI?si=VptYtaXS170VIQMj)
 
 
 ---
