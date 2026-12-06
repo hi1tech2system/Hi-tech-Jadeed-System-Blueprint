@@ -15,7 +15,8 @@ Global Open-Source Blueprint &amp; Referendum Portal — Zero Patents, Zero Poll
 ---
 
 ## 📖 Historical Record & Core Vision
-First envisioned **16 years ago (in 2010)** via Facebook Pages, **Jadeed System (v50)** is a complete technological, economic, and ecological blueprint designed to replace fossil fuels, chemical batteries, and debt-based exploitation with clean, automated, and self-sustaining infrastructure:
+First envisioned **16 years ago (in 2010)** in Urdu via Facebook Pages—originally designed around conventional train lines, direct DC voltage rails, and trolley vans for supply—this concept has evolved alongside modern technology into **Jadeed System (v50)**, a complete technological, economic, and ecological blueprint designed to replace fossil fuels, chemical batteries, and debt-based exploitation with clean, automated, and self-sustaining infrastructure:
+
 
 * **Zero-Capital Volunteer Build** • **Zero Battery & Fuel Pollution** • **100–250m Villa Spacing**
 * **Universal 360° Wireless Bypass Mesh** • **3-Tier Self-Healing Internet** • **Zero Cash & Digital Quota Economy**
