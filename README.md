@@ -9,7 +9,7 @@
 
 ## 🚀 Live Portal & Concept Video
 * 🗳 **Global Referendum & Engineering Portal:** [Click Here to Review, Vote & Submit Engineering Designs](https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec)
-* 🎥 **Concept & Visual Prototype Video:** [Watch Jadeed System on YouTube](https://youtu.be/h8Z4ZBO9JjI?si=VePFiqCBftSix3lj)*
+* 🎥 **Concept & Visual Prototype Video:** [Watch Jadeed System on YouTube](https://youtu.be/h8Z4ZBO9JjI?si=VePFiqCBftSix3lj)
 
 ## Historical Background & Core Principles
 * **Origin:** This concept was originally written and shared 16 years ago (in 2010) via Facebook pages; 16 years prior to that, the early vision was primarily based on DC voltage train lines.
@@ -54,7 +54,7 @@
 * **Geographical Service Hubs & 2-Month Reserves:** Service hubs located every 10 km in plains and at suitable mountain points (equipped with mobile cooking, laundry, dishwasher, and salon pods) provide kitchens, laundry, medical aid, haircuts, cleaning, parking, and social halls. Every household also maintains a 2-month reserve food supply.
 * **Automated Robotic Kitchens, Drone Delivery & Freedom to Cook:** Cooking hubs mean that meals of your choice are freshly prepared by automated robotic hands and delivered from the nearest hub via drone directly to your moving villa, where your home robot receives and serves them to you. Additionally, you can order custom food, drinks, and fresh fruits at social gathering hubs—or, if you prefer to cook yourself inside your villa, all required fresh vegetables and ingredients will be delivered right to your door.
 * **Graphene-Heated Massage Seats & Robotic Sterilization in Social Hubs:** All social gathering hubs are equipped with automated massage chairs featuring built-in graphene heating systems. Immediately after each person finishes using a seat, a dedicated sanitization robot thoroughly cleans and sterilizes it to make it completely germ-free and ready for the next visitor.
-* ## PART 3: ZERO-BATTERY ROBOTIC AGRICULTURE, SMART DAIRY & LAND RESTORATION
+## PART 3: ZERO-BATTERY ROBOTIC AGRICULTURE, SMART DAIRY & LAND RESTORATION
 ### 1. Supercapacitor Field Robots (Zero-Battery Farming)
 * Chemical batteries and field towers are eliminated. Chain-tracked agricultural robots run on clean supercapacitors (DC Capacitors) powered wirelessly via two-way dishes along the 3 km farm tracks and overhead relay monitoring drones—autonomously handling plowing, weeding, seeding, irrigation, and harvesting.
 
