@@ -9,7 +9,7 @@
 
 ## 🚀 Live Portal & Concept Video
 * 🗳 **Global Referendum & Engineering Portal:** [Click Here to Review, Vote & Submit Engineering Designs](https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec)
-* 🎥 **Concept & Visual Prototype Video:** Watch Jadeed System on YouTube:(https://youtu.be/h8Z4ZBO9JjI?si=VePFiqCBftSix3lj)*
+* 🎥 **Concept & Visual Prototype Video:** [Watch Jadeed System on YouTube](https://youtu.be/h8Z4ZBO9JjI?si=VePFiqCBftSix3lj)*
 
 ## Historical Background & Core Principles
 * **Origin:** This concept was originally written and shared 16 years ago (in 2010) via Facebook pages; 16 years prior to that, the early vision was primarily based on DC voltage train lines.
@@ -48,7 +48,6 @@
 * **Tier 1:** Ultra-high-speed internet travels inside the wireless power beams (Data-over-Power).
 * **Tier 2:** Under-track armored fiber-optic cables interconnect all regional and central data centers.
 * **Tier 3:** Local Edge AI maintains autonomous control during brief signal drops, while live-mirrored data centers in snowy regions, deserts, and towers are secured strictly by authorized engineers’ biometrics (iris, voice, fingerprint).
-
 ### 4. Dual Logistics, Geographical Service Hubs & Zero-Labor Factories
 * **Food Drones & Track Cargo Villas:** Fresh agricultural produce travels internationally via all-weather heated cargo drones, while clothing, footwear, and other goods move inside cargo villas on the maglev track to reduce air traffic.
 * **Zero-Labor Robotic Factories:** All manufacturing facilities—including textile, garment, footwear, and daily-goods factories—operate as 100% automated robotic factories with zero human labor.
