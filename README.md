@@ -1,7 +1,7 @@
 🌐 Read in your language / اپنی زبان میں پڑھیں:
 [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 Last Updated: December 9, 2026
+🆕 Last Updated: December 11, 2026
 
 # JADEED SYSTEM — COMPLETE MASTER BLUEPRINT
 
@@ -103,6 +103,16 @@
 * **Luxury Medical Buses & Sightseeing:** Until the mobile villa network is fully completed, elderly citizens and persons with severe disabilities can travel in specialized medical buses cruising at a comfortable speed of 10 km/h. These buses allow them to socialize happily with one another while enjoying guided tours of scenic destinations and mountain health resorts.
 * **Hotel Accommodation & 24/7 Medical Supervision:** During their journeys, accommodations are arranged in top-tier hotels. Trained nurses and specialist doctors remain available around the clock—both onboard the buses and at the hotels—to provide continuous care and medical supervision.
 * **Bus Features & Direct Family Connection:** These buses are equipped with sofa-cum-beds, onboard washrooms, panoramic glass roofs, oxygen supply systems, and nutritious meals. Furthermore, advanced cameras and live video screens installed at every seat allow passengers to stay in direct, real-time contact with their families and children at all times.
+---
+
+## 🆕 Engineering Updates & Changelog — December 11, 2026
+
+* **Weather-Resilient Mountain Dishes, Lightning Arrestors & Adaptive Power Boost:** All peak-to-peak wireless power dishes are equipped with built-in Nano-Graphene heating elements, hydrophobic ice-shedding coatings, and ultrasonic micro-vibration to prevent snow accumulation. Lower weather-penetrating microwave bands (2.45 / 5.8 GHz) and automated Adaptive Power Boost ensure uninterrupted energy and signal transmission even during heavy blizzards. Furthermore, every mountain tower is topped with an elevated copper lightning arrestor rod that captures lightning strikes away from the dishes, isolates sensitive circuits within 1 millisecond while rerouting power via adjacent peaks, and channels the captured surge safely into the underground Natural Power Dishes Line.
+* **Self-Heating Anti-Slip Roof Deck:** If snow falls onto the open rooftop deck when the canopy is retracted, an under-floor Nano-Graphene heating mesh automatically melts the snow upon contact. Heated perimeter drainage channels direct the melted water safely away from the villa's glass walls, while a micro-textured anti-slip, ice-phobic surface keeps the deck safe to walk on in all weather.
+* **Chassis-Anchored Hydraulic Smart Canopy & Closed-Umbrella Lightning Mast:** The rooftop transparent smart canopy's telescopic hydraulic arms are anchored directly into the villa's main structural chassis, eliminating the need for separate corner mechanical latches. During thunderclouds before rain begins, the canopy arms remain closed while its central mast elevates via hydraulic jack to act as a lightning tower—capturing lightning strikes safely and routing the surge through the chassis into the under-track power line while keeping people on the roof completely safe. Once rain or snow starts, the arms extend 1 to 2 feet past the villa walls as an overhanging drip edge so water and snow fall clear of the glass; residents can raise or lower it for fresh air, extend it partially to shade only the sofa lounge, let it auto-retract flush with the roof walls during extreme windstorms, and retract it completely into a concealed compartment behind the capsule elevator beneath a flush roof door when closed.
+* **Under-Roof Retractable 2-Seater Drone Hangar:** Rather than remaining exposed on the open deck, the companion 2-seater drone folds its propeller arms after landing and descends via a hydraulic jack platform into a concealed under-roof hangar beneath a flush sliding deck door, keeping the rooftop completely open and protecting the drone from extreme weather until the next flight.
+* **Magnetic Airlock Drone Food Delivery:** When delivering meals to a moving villa, the food drone matches the villa's exact speed (zero relative velocity) and docks its thermal food box into a magnetic, weather-sealed rooftop airlock hatch, where the home robot safely retrieves and serves the meal.
+* **Full-Screen Robot Face & 4–6 Transparent Glass Stand Screens:** For lifelike communication, the home robot's face switches to a full-screen live video display during calls, while 4 to 6 lightweight, wireless transparent glass stand screens can be placed by the robot around the rooftop sofa lounge (alongside direct smart-glass projection) so family members and friends appear in life-size clarity as if sitting right beside you.
 
 ---
 
